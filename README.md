@@ -1,5 +1,7 @@
 # mini-vector-db
 
+By William Lovequist
+
 A small vector database built on SQLite. Python 3.8+, no dependencies.
 
 ```bash
